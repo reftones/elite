@@ -98,7 +98,7 @@ class Buyer:
                 Deleter(self.cookie).delete_asset(id_)
 
 def main():
-    COOKIE = "CAEaBBAEGAEiHAoEZHVpZBIUMTM3NjMzMzMyNzMzMzgzMTc3MjQoAw.iHMi_PJWZEHwpO8CHGsN9rE_2FfTe-F2c7COJ5CVGwBappyQMTHYjMsy5ZZyiFImAv_O9e3Xut14HUJAUgxiQUkIeW2vk-m0IWTolm0tp_NXYD5HQICW7kFgI1CYp-ecTgUYj5h64RjdwgLDcZqvc1HPTpaeNK3BdsUzhxDV5R-u3oMMWzYyC6ES-LiI82ppPTTeh-FyTYFJPZAlxWco6vErZx0Wd3oNXQSP7c_gKZgGL_mEM6hAlYl3J-fiVf0EX0jkPB1rjgtJLAeF2h8UZY3xKeNCgDZXKgmXwshYgebItsfl7yKhymsoNt9GyUYVbBbm_wpUqEZl5S3tUx4iRlL22Z8aoDBtuNf4Sc7u0TDMEWMG7oKYPy0qWZt5WVo_VKcraRBIApNYdihZRZcWcJZiu0Ze1Zi-zUS3UvNewKgcNe_vjh0zaByK4Dp_Dg8u7uhzvF2Hh-VI9eXiZdssoP2s8d_BEzftgg2Fa6Lb6gr7R8iWtAvP_upENntcmW5hteFElUGV6VBvbJTTpeAwNe2Mqvmma497uUTNYd_O5qS5K9yJY_s4qGFP5-CyYHvEhgUk9GRh_otSUkTTdmz-s78NnMoxvP1Qs6jODtfQr3kWTAFeXsdeHc6eRslnyEHETJ-P6Zm29nErZqYO0_ZQbUbTqh2x5XvuJP_hE8pr-cGTaRkRv8LixQvwMpRF1HiVqYsUWREr2AZKy8q6Geje1YybGr0CKEbk3zFXczoGbtBWKDEipt43lLGQzK_SlClUvFJ5qkx3lQb6AtlFibwIAFbWlUiqAJvvxY-ZgBH8YzJ_Zbn0eBC9sMu9DpNDXQtAt6XhC612tmdoFnpFglP2Pa6YuTFI-lu8xmO1G69SPScvmaZ4PRwud5yD0oR00aPBL7_lsfhmEh7AqFAkR_ySg94P4zp3prryOXjkWxe2jfg.ZqoDSGML-UGmWQ8ZwJDa2mHpyNs"
+    COOKIE = ""
 
     if not COOKIE or COOKIE == "YOUR_COOKIE_HERE":
         print("Set your .ROBLOSECURITY cookie in the COOKIE variable.")
