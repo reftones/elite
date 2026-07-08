@@ -100,7 +100,7 @@ class Buyer:
 def main():
     COOKIE = ""
 
-    if not COOKIE or COOKIE == "YOUR_COOKIE_HERE":
+    if not COOKIE or COOKIE == "":
         print("Set your .ROBLOSECURITY cookie in the COOKIE variable.")
         return
 
